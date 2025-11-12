@@ -1,0 +1,53 @@
+# Flutter/Dart
+ebarangay/.dart_tool/
+ebarangay/.flutter-plugins
+ebarangay/.flutter-plugins-dependencies
+ebarangay/.packages
+ebarangay/.pub-cache/
+ebarangay/.pub/
+ebarangay/build/
+ebarangay/.flutter_tool_state
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Android
+ebarangay/android/app/debug
+ebarangay/android/app/profile
+ebarangay/android/app/release
+ebarangay/android/.gradle/
+ebarangay/android/local.properties
+
+# iOS
+ebarangay/ios/Pods/
+ebarangay/ios/.symlinks/
+ebarangay/ios/Flutter/Flutter.framework
+ebarangay/ios/Flutter/Flutter.podspec
+
+# Flutter SDK (if cloned locally)
+/home/runner/flutter/
+
+# Logs
+*.log
+/tmp/logs/
+
+# Coverage
+coverage/
+
+# Exceptions
+!**/ios/**/default.mode1v3
+!**/ios/**/default.mode2v3
+!**/ios/**/default.pbxuser
+!**/ios/**/default.perspectivev3

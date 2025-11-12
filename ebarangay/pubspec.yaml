@@ -1,5 +1,5 @@
 name: ebarangay
-description: "A new Flutter project."
+description: "eBarangay - Local Government Appointment Application for accessible barangay services"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -31,9 +31,13 @@ dependencies:
   flutter:
     sdk: flutter
 
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  table_calendar: ^3.0.9
+  image_picker: ^1.0.4
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  intl: ^0.19.0
+  flutter_tts: ^4.0.2
 
 dev_dependencies:
   flutter_test:
